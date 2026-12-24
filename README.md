@@ -1,24 +1,19 @@
 # Art Index
 
-## Install Streamlit
+Interactive dashboards of Estonian and European art auction data, built with Python and Streamlit at Kanvas.ai. They show a price index, sales volume, and sales by artist and auction house. The Estonian data goes back to 2002.
 
-Streamlit requires Python 3.8 (3.9 appears not yet to be supported)
+- `scrapers/`: collecting the auction data
+- `data/`: cleaned data
+- `🎨_English.py` and `pages/`: the dashboards
 
-$ virtualenv -p /usr/bin/python3.8 venv
+## Run locally
 
-$ source venv/bin/activate
-
-$ pip install streamlit
-
-## Install Requirements - Streamlit Standalone
-
-$ git pull https://github.com/kanvas-ai/artindex.git
-
-$ pip install -r requiments.txt
-
-$ streamlit run Home.py
-
-This should launch a browser on localhost:8501.
+```bash
+git clone https://github.com/kanvas-ai/artindex.git
+cd artindex
+pip install -r requirements.txt
+streamlit run 🎨_English.py
+```
 
 
 ## Update Content - Streamlit + Ngnix
